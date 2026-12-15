@@ -1,11 +1,10 @@
+
 <div align="center">
 
-<!-- ASCII 3D Header with Animation Effect -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff00,50:00ffff,100:0000ff&height=300&section=header&text=TheProgrammerRassam&fontSize=60&animation=twinkling&fontAlignY=35&desc=Cosmic%20Code%20Alchemist%20%E2%88%9E&descAlignY=51&descSize=20" />
 
 </div>
 
-<!-- SYSTEM BOOT SEQUENCE -->
 <div align="center">
 
 ```ascii
@@ -20,6 +19,26 @@
 </div>
 
 ---
+
+# TheProgrammerRassam
+
+Software Developer and Computer Science Researcher.
+
+I work with:
+- MIPS Assembly
+- PHP
+- JavaScript
+- Python
+- Java
+- Reverse Engineering
+
+My interests include software development,
+computer architecture, and low-level programming.
+
+Explore my repositories to see my projects.
+
+---
+
 
 <div align="center" >
 
