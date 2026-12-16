@@ -1,96 +1,111 @@
-# TheProgrammerRassam
+# Hi, I'm Hammam Rassam 👋
 
-### Computer Science Enthusiast · Software Developer · Technology Researcher
+### Flutter Developer | Mobile App Development | Software Engineering
 
-I am a computer science enthusiast with a deep curiosity about how technology works beneath the surface.
+I build practical mobile applications with **Flutter and Dart**, focusing on clean user experiences, useful features, and reliable application architecture.
 
-I enjoy exploring the fundamentals of computing, understanding complex technical concepts, and turning ideas into practical implementations.
+I enjoy turning ideas into working software — from designing mobile interfaces to integrating backend services and databases.
 
-My interests extend beyond writing code. I am particularly drawn to understanding the logic, architecture, and mechanisms that make software and computer systems work.
-
-I believe that meaningful programming begins with understanding, questioning, and continuous exploration.
+Currently based in **Yemen** 🇾🇪 and continuously improving my skills through hands-on projects and software development.
 
 ---
 
-## Areas of Interest
+## 🚀 Featured Projects
 
-- **Computer Architecture & Low-Level Programming** — Exploring how computers execute instructions and manage computation.
-- **Software Development** — Designing and implementing practical software solutions.
-- **Computer Vision & Artificial Intelligence** — Exploring intelligent systems and visual data processing.
-- **Programming Languages** — Learning different programming paradigms and understanding their underlying concepts.
-- **Technical Research** — Investigating unfamiliar technologies, exploring how things work, and learning through experimentation.
+### 1. UniStudent — University Attendance System
 
----
+A university attendance management application designed to make student attendance more organized and efficient.
 
-## Technologies & Tools
+**Tech Stack:** Flutter · Dart · PHP · MySQL · Android
 
-**Programming Languages**
+**Key Features:**
+- QR-based attendance.
+- Rotating verification codes.
+- Location-aware attendance.
+- Student schedules and courses.
+- Attendance tracking and absence calendar.
+- Admin dashboard and backend API.
+- Hall locations and map-related features.
 
-- MIPS Assembly
-- Java
-- Python
-- PHP
-- JavaScript
+**Project Links:**
 
-**Technical Fields**
-
-- Computer Architecture
-- Object-Oriented Programming
-- Computer Vision
-- Software Development
-- Low-Level Programming
+[View Repository](https://github.com/TheProgrammerRassam/UniStudent) · [View Documentation](https://github.com/TheProgrammerRassam/UniStudent#readme)
 
 ---
 
-## Selected Projects
+### 2. Flutter Mini Store — E-commerce Mobile App
 
-### MIPS Assembly
+A modern shopping application built with Flutter, featuring a product browsing experience and shopping cart functionality.
 
-Exploring computer architecture and low-level programming through practical assignments and implementations.
+**Tech Stack:** Flutter · Dart · Material Design 3
 
-- [MIPS Assembly Assignments and Solutions](https://github.com/TheProgrammerRassam/MIPS-Assembly-Assignments-and-Solutions)
-- [MIPS Assembly Final Project](https://github.com/TheProgrammerRassam/Final-Project-MIPS-assembly-)
+**Key Features:**
+- Product grid and browsing.
+- Product search.
+- Category filtering.
+- Add-to-cart functionality.
+- Shopping cart counter.
+- Light and dark theme support.
 
-### Java Development
+**Project Links:**
 
-Developing software applications with an emphasis on programming fundamentals and practical implementation.
-
-- [Java Quiz System](https://github.com/TheProgrammerRassam/java-quiz-system)
-- [CloudSim Scenario](https://github.com/TheProgrammerRassam/CloudSimSenario)
-
-### Python & Computer Vision
-
-Exploring computer vision through a real-time facial recognition project.
-
-- [Real-Time Face Recognition](https://github.com/TheProgrammerRassam/RealTimeFaceRecognition)
+[View Repository](https://github.com/TheProgrammerRassam/flutter-mini-store)
 
 ---
 
-## My Approach to Learning
+## 🛠️ Technologies & Tools
 
-I do not see programming as simply writing instructions for a machine.
+### Mobile Development
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-I see it as a continuous process of understanding problems, investigating how systems work, experimenting with possible solutions, and learning from the results.
+### Backend & Databases
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-I value curiosity over assumptions, understanding over memorization, and practical exploration over superficial knowledge.
-
----
-
-## Beyond the Code
-
-I am interested in the questions that lie behind technology:
-
-- How do computer systems actually work?
-- What happens beneath the abstractions we use every day?
-- How can complex technical ideas be understood and implemented?
-- What can we discover by exploring the internals of software and hardware?
-
-These questions are what keep me exploring.
+### Development Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## Connect
+## 🎯 What I'm Working On
 
-GitHub: https://github.com/TheProgrammerRassam
+- Building practical Flutter applications.
+- Improving mobile application architecture and code quality.
+- Learning backend integration and database design.
+- Exploring software engineering and computer science fundamentals.
+- Turning real-world problems into useful software solutions.
 
-*Always learning. Always questioning. Always exploring.*
+---
+
+## 🤝 Open to Opportunities
+
+I'm interested in:
+- Flutter mobile application development.
+- Junior software developer opportunities.
+- Freelance mobile app projects.
+- Open-source collaboration.
+- Working with developers and teams on useful products.
+
+Have a project idea or an opportunity to collaborate?
+
+**Let's connect through GitHub.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-TheProgrammerRassam-181717?style=for-the-badge&logo=github)](https://github.com/TheProgrammerRassam)
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TheProgrammerRassam&show_icons=true&hide_border=true&theme=transparent)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TheProgrammerRassam&layout=compact&hide_border=true&theme=transparent)
+
+---
+
+<p align="center">
+  <i>Building, learning, and improving — one project at a time.</i>
+</p>
